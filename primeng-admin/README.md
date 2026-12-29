@@ -2,7 +2,7 @@
 
 An inventory admin dashboard built with **Angular 21**, **NgRx** and **PrimeNG**. It covers product management (add, edit, delete, search, sort), analytics charts, login with route guards, toast notifications, an HTTP interceptor and dark mode.
 
-> **Live demo:** _coming soon_
+> **Live demo:** https://prime-ng-admin.vercel.app
 > **Login:** `admin` / `admin123`
 
 ![Dashboard](docs/screenshots/dashboard-light.png)
