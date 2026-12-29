@@ -11,12 +11,13 @@ import { ProductEffects } from './store/products/product.effects';
 import { productFeatureKey, productReducer } from './store/products/product.reducer';
 import { MessageService } from 'primeng/api';
 import { authInterceptor } from './interceptors/auth.interceptor';
+import { mockApiInterceptor } from './interceptors/mock-api.interceptor';
 
 export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
     provideRouter(routes),
-    provideHttpClient(withFetch(), withInterceptors([authInterceptor])),
+    provideHttpClient(withFetch(), withInterceptors([authInterceptor, mockApiInterceptor])),
     provideStore({ [productFeatureKey]: productReducer }),
     provideEffects(ProductEffects),
     provideStoreDevtools({ maxAge: 50, logOnly: !isDevMode() }),
