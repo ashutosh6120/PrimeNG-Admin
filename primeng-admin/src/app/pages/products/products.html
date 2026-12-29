@@ -1,0 +1,169 @@
+<div class="flex items-center justify-between mb-4">
+  <h1 class="text-2xl font-bold text-color">Products</h1>
+  <span class="text-muted-color">{{ totalCount() }} items</span>
+</div>
+
+<!-- @if (loading()) {
+  <div class="flex justify-center py-8">
+    <p-progress-spinner />
+  </div>
+} -->
+
+@if (error()) {
+  <p-message severity="error" styleClass="mb-4">{{ error() }}</p-message>
+}
+
+<!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+  @for (product of products(); track product.id) {
+    <div class="p-4 rounded-xl border bg-surface-0 dark:bg-surface-900 border-surface-200 dark:border-surface-700">
+      <p class="text-sm text-muted-color">{{ product.category }}</p>
+      <h2 class="font-semibold text-color mt-1">{{ product.name }}</h2>
+      <p class="text-lg font-bold text-primary mt-2">{{ product.price | currency: 'INR' }}</p>
+      <p class="text-sm text-muted-color mt-1">Stock: {{ product.stock }}</p>
+    </div>
+  } @empty {
+    <p class="text-muted-color">No products found.</p>
+  }
+</div> -->
+
+<p-table
+  #dt
+  [value]="tableProducts()"
+  [loading]="loading()"
+  [paginator]="true"
+  [rows]="50"
+  [rowsPerPageOptions]="[10, 25, 50]"
+  [globalFilterFields]="['name', 'category', 'status']"
+  dataKey="id"
+  [tableStyle]="{ 'min-width': '60rem' }"
+>
+  <ng-template #caption>
+    <div class="flex justify-between">
+      <p-button label="New Product" icon="pi pi-plus" (onClick)="openNew()" />
+      <p-iconfield>
+        <p-inputicon styleClass="pi pi-search" />
+        <input
+          pInputText
+          type="text"
+          placeholder="Search products..."
+          (input)="onSearch(dt, $event)"
+        />
+      </p-iconfield>
+    </div>
+  </ng-template>
+
+  <ng-template #header>
+    <tr>
+      <th pSortableColumn="name">Name <p-sortIcon field="name" /></th>
+      <th pSortableColumn="category">Category <p-sortIcon field="category" /></th>
+      <th pSortableColumn="price">Price <p-sortIcon field="price" /></th>
+      <th pSortableColumn="stock">Stock <p-sortIcon field="stock" /></th>
+      <th pSortableColumn="rating">Rating <p-sortIcon field="rating" /></th>
+      <th>Status</th>
+      <th>Actions</th>
+    </tr>
+  </ng-template>
+
+  <ng-template #body let-product>
+    <tr>
+      <td class="font-medium">{{ product.name }}</td>
+      <td>{{ product.category }}</td>
+      <td>{{ product.price | currency: 'INR' }}</td>
+      <td>{{ product.stock }}</td>
+      <td><i class="pi pi-star-fill text-yellow-500 mr-1"></i>{{ product.rating }}</td>
+      <td>
+        <p-tag [value]="statusLabel[product.status]" [severity]="statusSeverity[product.status]" />
+      </td>
+      <td>
+        <p-button
+          icon="pi pi-pencil"
+          severity="secondary"
+          [rounded]="true"
+          [text]="true"
+          (onClick)="openEdit(product)"
+        />
+        <p-button
+          icon="pi pi-trash"
+          severity="danger"
+          [rounded]="true"
+          [text]="true"
+          (onClick)="confirmDelete(product)"
+        />
+      </td>
+    </tr>
+  </ng-template>
+
+  <ng-template #emptymessage>
+    <tr>
+      <td colspan="7" class="text-center text-muted-color">No products found.</td>
+    </tr>
+  </ng-template>
+</p-table>
+
+<p-dialog
+  [header]="dialogTitle()"
+  [(visible)]="dialogVisible"
+  [modal]="true"
+  [style]="{ width: '28rem' }"
+>
+  <form [formGroup]="form" class="flex flex-col gap-4">
+    <div class="flex flex-col gap-2">
+      <label for="name" class="font-medium">Name</label>
+      <input pInputText id="name" formControlName="name" [fluid]="true" />
+      @if (form.controls.name.touched && form.controls.name.invalid) {
+        <small class="text-red-500">Name is required</small>
+      }
+    </div>
+
+    <div class="flex flex-col gap-2">
+      <label for="category" class="font-medium">Category</label>
+      <input pInputText id="category" formControlName="category" [fluid]="true" />
+      @if (form.controls.category.touched && form.controls.category.invalid) {
+        <small class="text-red-500">Category is required</small>
+      }
+    </div>
+
+    <div class="flex flex-col gap-2">
+      <label for="price" class="font-medium">Price</label>
+      <p-inputnumber
+        inputId="price"
+        formControlName="price"
+        mode="currency"
+        currency="INR"
+        locale="en-IN"
+        [fluid]="true"
+      />
+    </div>
+
+    <div class="grid grid-cols-2 gap-4">
+      <div class="flex flex-col gap-2">
+        <label for="stock" class="font-medium">Stock</label>
+        <p-inputnumber inputId="stock" formControlName="stock" [min]="0" [fluid]="true" />
+      </div>
+      <div class="flex flex-col gap-2">
+        <label for="rating" class="font-medium">Rating</label>
+        <p-inputnumber
+          inputId="rating"
+          formControlName="rating"
+          [min]="0"
+          [max]="5"
+          [minFractionDigits]="1"
+          [maxFractionDigits]="1"
+          [fluid]="true"
+        />
+      </div>
+    </div>
+  </form>
+
+  <ng-template #footer>
+    <p-button
+      label="Cancel"
+      severity="secondary"
+      [text]="true"
+      (onClick)="dialogVisible.set(false)"
+    />
+    <p-button label="Save" icon="pi pi-check" (onClick)="saveProduct()" />
+  </ng-template>
+</p-dialog>
+
+<p-confirmdialog />

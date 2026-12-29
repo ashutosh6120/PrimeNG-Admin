@@ -1,0 +1,1357 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "category": "Electronics",
+      "price": 129.99,
+      "stock": 45,
+      "status": "INSTOCK",
+      "rating": 4.5,
+      "createdAt": "2026-07-03"
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch",
+      "category": "Electronics",
+      "price": 249,
+      "stock": 8,
+      "status": "LOWSTOCK",
+      "rating": 4.2,
+      "createdAt": "2026-07-15"
+    },
+    {
+      "id": 5,
+      "name": "Leather Wallet",
+      "category": "Accessories",
+      "price": 39.99,
+      "stock": 120,
+      "status": "INSTOCK",
+      "rating": 4.3,
+      "createdAt": "2026-08-20"
+    },
+    {
+      "id": 7,
+      "name": "Coffee Maker",
+      "category": "Home",
+      "price": 79.99,
+      "stock": 30,
+      "status": "INSTOCK",
+      "rating": 4.6,
+      "createdAt": "2026-09-18"
+    },
+    {
+      "id": 8,
+      "name": "Desk Lamp",
+      "category": "Home",
+      "price": 34.5,
+      "stock": 0,
+      "status": "OUTOFSTOCK",
+      "rating": 4.1,
+      "createdAt": "2026-10-05"
+    },
+    {
+      "id": 9,
+      "name": "Bluetooth Speaker",
+      "category": "Electronics",
+      "price": 59.99,
+      "stock": 75,
+      "status": "INSTOCK",
+      "rating": 4.4,
+      "createdAt": "2026-10-22"
+    },
+    {
+      "id": 10,
+      "name": "Water Bottle",
+      "category": "Fitness",
+      "price": 15,
+      "stock": 200,
+      "status": "INSTOCK",
+      "rating": 4.8,
+      "createdAt": "2026-11-03"
+    },
+    {
+      "id": 11,
+      "name": "Backpack",
+      "category": "Accessories",
+      "price": 69,
+      "stock": 9,
+      "status": "LOWSTOCK",
+      "rating": 4.5,
+      "createdAt": "2026-11-19"
+    },
+    {
+      "id": 12,
+      "name": "Throw Pillow",
+      "category": "Home",
+      "price": 19.99,
+      "stock": 85,
+      "status": "INSTOCK",
+      "rating": 4.2,
+      "createdAt": "2026-12-01"
+    },
+    {
+      "id": 13,
+      "name": "Samsung Galaxy S21",
+      "category": "Smartphones",
+      "price": 29999,
+      "stock": 25,
+      "status": "INSTOCK",
+      "rating": 4.3,
+      "createdAt": "2026-12-02"
+    },
+    {
+      "id": 14,
+      "name": "Samsung Galaxy S22",
+      "category": "Smartphones",
+      "price": 34999,
+      "stock": 18,
+      "status": "INSTOCK",
+      "rating": 4.4,
+      "createdAt": "2026-12-03"
+    },
+    {
+      "id": 15,
+      "name": "Samsung Galaxy S23",
+      "category": "Smartphones",
+      "price": 44999,
+      "stock": 32,
+      "status": "INSTOCK",
+      "rating": 4.6,
+      "createdAt": "2026-12-04"
+    },
+    {
+      "id": 16,
+      "name": "Samsung Galaxy S24",
+      "category": "Smartphones",
+      "price": 59999,
+      "stock": 15,
+      "status": "INSTOCK",
+      "rating": 4.7,
+      "createdAt": "2026-12-05"
+    },
+    {
+      "id": 17,
+      "name": "Samsung Galaxy S25",
+      "category": "Smartphones",
+      "price": 79999,
+      "stock": 12,
+      "status": "LOWSTOCK",
+      "rating": 4.8,
+      "createdAt": "2026-12-06"
+    },
+    {
+      "id": 18,
+      "name": "Samsung Galaxy S26",
+      "category": "Smartphones",
+      "price": 89999,
+      "stock": 8,
+      "status": "LOWSTOCK",
+      "rating": 4.7,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "id": 19,
+      "name": "Samsung Galaxy A21",
+      "category": "Smartphones",
+      "price": 11999,
+      "stock": 40,
+      "status": "INSTOCK",
+      "rating": 4,
+      "createdAt": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "name": "Samsung Galaxy A22",
+      "category": "Smartphones",
+      "price": 12999,
+      "stock": 35,
+      "status": "INSTOCK",
+      "rating": 4.1,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": 21,
+      "name": "Samsung Galaxy A23",
+      "category": "Smartphones",
+      "price": 14999,
+      "stock": 28,
+      "status": "INSTOCK",
+      "rating": 4.2,
+      "createdAt": "2026-12-10"
+    },
+    {
+      "id": 22,
+      "name": "Samsung Galaxy A24",
+      "category": "Smartphones",
+      "price": 16999,
+      "stock": 20,
+      "status": "INSTOCK",
+      "rating": 4.2,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": 23,
+      "name": "Samsung Galaxy A25",
+      "category": "Smartphones",
+      "price": 19999,
+      "stock": 30,
+      "status": "INSTOCK",
+      "rating": 4.4,
+      "createdAt": "2026-12-12"
+    },
+    {
+      "id": 24,
+      "name": "Samsung Galaxy A31",
+      "category": "Smartphones",
+      "price": 13999,
+      "stock": 14,
+      "status": "LOWSTOCK",
+      "rating": 4,
+      "createdAt": "2026-12-13"
+    },
+    {
+      "id": 25,
+      "name": "Samsung Galaxy A32",
+      "category": "Smartphones",
+      "price": 15999,
+      "stock": 22,
+      "status": "INSTOCK",
+      "rating": 4.1,
+      "createdAt": "2026-12-14"
+    },
+    {
+      "id": 26,
+      "name": "Samsung Galaxy A33",
+      "category": "Smartphones",
+      "price": 18999,
+      "stock": 19,
+      "status": "INSTOCK",
+      "rating": 4.3,
+      "createdAt": "2026-12-15"
+    },
+    {
+      "id": 27,
+      "name": "Samsung Galaxy A34",
+      "category": "Smartphones",
+      "price": 22999,
+      "stock": 25,
+      "status": "INSTOCK",
+      "rating": 4.4,
+      "createdAt": "2026-12-16"
+    },
+    {
+      "id": 28,
+      "name": "Samsung Galaxy A35",
+      "category": "Smartphones",
+      "price": 26999,
+      "stock": 17,
+      "status": "INSTOCK",
+      "rating": 4.5,
+      "createdAt": "2026-12-17"
+    },
+    {
+      "id": 29,
+      "name": "Samsung Galaxy A51",
+      "category": "Smartphones",
+      "price": 17999,
+      "stock": 10,
+      "status": "LOWSTOCK",
+      "rating": 4.2,
+      "createdAt": "2026-12-18"
+    },
+    {
+      "id": 30,
+      "name": "Samsung Galaxy A52",
+      "category": "Smartphones",
+      "price": 21999,
+      "stock": 15,
+      "status": "INSTOCK",
+      "rating": 4.3,
+      "createdAt": "2026-12-19"
+    },
+    {
+      "id": 31,
+      "name": "Samsung Galaxy A53",
+      "category": "Smartphones",
+      "price": 24999,
+      "stock": 21,
+      "status": "INSTOCK",
+      "rating": 4.4,
+      "createdAt": "2026-12-20"
+    },
+    {
+      "id": 32,
+      "name": "Samsung Galaxy A54",
+      "category": "Smartphones",
+      "price": 28999,
+      "stock": 16,
+      "status": "INSTOCK",
+      "rating": 4.5,
+      "createdAt": "2026-12-21"
+    },
+    {
+      "id": 33,
+      "name": "Samsung Galaxy A55",
+      "category": "Smartphones",
+      "price": 33999,
+      "stock": 13,
+      "status": "INSTOCK",
+      "rating": 4.6,
+      "createdAt": "2026-12-22"
+    },
+    {
+      "id": 34,
+      "name": "Samsung Galaxy A56",
+      "category": "Smartphones",
+      "price": 36999,
+      "stock": 9,
+      "status": "LOWSTOCK",
+      "rating": 4.6,
+      "createdAt": "2026-12-23"
+    },
+    {
+      "id": 35,
+      "name": "Samsung Galaxy A71",
+      "category": "Smartphones",
+      "price": 23999,
+      "stock": 11,
+      "status": "INSTOCK",
+      "rating": 4.2,
+      "createdAt": "2026-12-24"
+    },
+    {
+      "id": 36,
+      "name": "Samsung Galaxy A72",
+      "category": "Smartphones",
+      "price": 26999,
+      "stock": 8,
+      "status": "LOWSTOCK",
+      "rating": 4.3,
+      "createdAt": "2026-12-25"
+    },
+    {
+      "id": 37,
+      "name": "Samsung Galaxy A73",
+      "category": "Smartphones",
+      "price": 29999,
+      "stock": 14,
+      "status": "INSTOCK",
+      "rating": 4.4,
+      "createdAt": "2026-12-26"
+    },
+    {
+      "id": 38,
+      "name": "Samsung Galaxy Tab A",
+      "category": "Tablets",
+      "price": 15999,
+      "stock": 30,
+      "status": "INSTOCK",
+      "rating": 4.2,
+      "createdAt": "2026-12-02"
+    },
+    {
+      "id": 39,
+      "name": "Samsung Galaxy Tab S8",
+      "category": "Tablets",
+      "price": 49999,
+      "stock": 12,
+      "status": "LOWSTOCK",
+      "rating": 4.6,
+      "createdAt": "2026-12-03"
+    },
+    {
+      "id": 40,
+      "name": "Samsung Galaxy Tab A8",
+      "category": "Tablets",
+      "price": 17999,
+      "stock": 20,
+      "status": "INSTOCK",
+      "rating": 4.3,
+      "createdAt": "2026-12-04"
+    },
+    {
+      "id": 41,
+      "name": "Samsung Galaxy Tab A9",
+      "category": "Tablets",
+      "price": 12999,
+      "stock": 25,
+      "status": "INSTOCK",
+      "rating": 4.4,
+      "createdAt": "2026-12-05"
+    },
+    {
+      "id": 42,
+      "name": "Samsung Galaxy Tab S10",
+      "category": "Tablets",
+      "price": 64999,
+      "stock": 10,
+      "status": "LOWSTOCK",
+      "rating": 4.7,
+      "createdAt": "2026-12-06"
+    },
+    {
+      "id": 43,
+      "name": "Samsung Galaxy Buds",
+      "category": "Audio",
+      "price": 8999,
+      "stock": 35,
+      "status": "INSTOCK",
+      "rating": 4.5,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "id": 44,
+      "name": "Samsung Headphones",
+      "category": "Audio",
+      "price": 6999,
+      "stock": 24,
+      "status": "INSTOCK",
+      "rating": 4.3,
+      "createdAt": "2026-12-08"
+    },
+    {
+      "id": 45,
+      "name": "Samsung Earphones",
+      "category": "Audio",
+      "price": 1999,
+      "stock": 60,
+      "status": "INSTOCK",
+      "rating": 4.1,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": 46,
+      "name": "MacBook Air M1",
+      "category": "Laptops",
+      "price": 69999,
+      "stock": 15,
+      "status": "INSTOCK",
+      "rating": 4.7,
+      "createdAt": "2026-12-10"
+    },
+    {
+      "id": 47,
+      "name": "MacBook Air M2",
+      "category": "Laptops",
+      "price": 89999,
+      "stock": 12,
+      "status": "INSTOCK",
+      "rating": 4.8,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": 48,
+      "name": "MacBook Air M3",
+      "category": "Laptops",
+      "price": 99999,
+      "stock": 18,
+      "status": "INSTOCK",
+      "rating": 4.8,
+      "createdAt": "2026-12-12"
+    },
+    {
+      "id": 49,
+      "name": "MacBook Air M4",
+      "category": "Laptops",
+      "price": 109999,
+      "stock": 10,
+      "status": "LOWSTOCK",
+      "rating": 4.9,
+      "createdAt": "2026-12-13"
+    },
+    {
+      "id": 50,
+      "name": "MacBook Air M5",
+      "category": "Laptops",
+      "price": 119999,
+      "stock": 0,
+      "status": "OUTOFSTOCK",
+      "rating": 4.9,
+      "createdAt": "2026-12-14"
+    },
+    {
+      "id": 51,
+      "name": "MacBook Pro M1",
+      "category": "Laptops",
+      "price": 129999,
+      "stock": 9,
+      "status": "LOWSTOCK",
+      "rating": 4.7,
+      "createdAt": "2026-12-15"
+    },
+    {
+      "id": 52,
+      "name": "MacBook Pro M2 Pro",
+      "category": "Laptops",
+      "price": 179999,
+      "stock": 7,
+      "status": "LOWSTOCK",
+      "rating": 4.8,
+      "createdAt": "2026-12-16"
+    },
+    {
+      "id": 53,
+      "name": "MacBook Pro M3 Pro",
+      "category": "Laptops",
+      "price": 199999,
+      "stock": 11,
+      "status": "INSTOCK",
+      "rating": 4.9,
+      "createdAt": "2026-12-17"
+    },
+    {
+      "id": 54,
+      "name": "MacBook Pro M4 Pro",
+      "category": "Laptops",
+      "price": 219999,
+      "stock": 8,
+      "status": "LOWSTOCK",
+      "rating": 4.9,
+      "createdAt": "2026-12-18"
+    },
+    {
+      "id": 55,
+      "name": "MacBook Pro M5 Pro",
+      "category": "Laptops",
+      "price": 239999,
+      "stock": 5,
+      "status": "LOWSTOCK",
+      "rating": 4.9,
+      "createdAt": "2026-12-19"
+    },
+    {
+      "id": 56,
+      "name": "MacBook Pro M1 Max",
+      "category": "Laptops",
+      "price": 249999,
+      "stock": 6,
+      "status": "LOWSTOCK",
+      "rating": 4.8,
+      "createdAt": "2026-12-20"
+    },
+    {
+      "id": 57,
+      "name": "MacBook Pro M2 Max",
+      "category": "Laptops",
+      "price": 269999,
+      "stock": 7,
+      "status": "LOWSTOCK",
+      "rating": 4.9,
+      "createdAt": "2026-12-21"
+    },
+    {
+      "id": 58,
+      "name": "MacBook Pro M3 Max",
+      "category": "Laptops",
+      "price": 289999,
+      "stock": 9,
+      "status": "INSTOCK",
+      "rating": 4.9,
+      "createdAt": "2026-12-22"
+    },
+    {
+      "id": 59,
+      "name": "MacBook Pro M4 Max",
+      "category": "Laptops",
+      "price": 319999,
+      "stock": 4,
+      "status": "LOWSTOCK",
+      "rating": 4.9,
+      "createdAt": "2026-12-23"
+    },
+    {
+      "id": 60,
+      "name": "MacBook Pro M5 Max",
+      "category": "Laptops",
+      "price": 349999,
+      "stock": 3,
+      "status": "LOWSTOCK",
+      "rating": 4.9,
+      "createdAt": "2026-12-24"
+    },
+    {
+      "id": 61,
+      "name": "Mac Mini",
+      "category": "Computers",
+      "price": 59999,
+      "stock": 20,
+      "status": "INSTOCK",
+      "rating": 4.7,
+      "createdAt": "2026-12-02"
+    },
+    {
+      "id": 62,
+      "name": "Apple Magic Mouse",
+      "category": "Accessories",
+      "price": 7999,
+      "stock": 45,
+      "status": "INSTOCK",
+      "rating": 4.3,
+      "createdAt": "2026-12-03"
+    },
+    {
+      "id": 63,
+      "name": "Apple Magic Keyboard",
+      "category": "Accessories",
+      "price": 9999,
+      "stock": 30,
+      "status": "INSTOCK",
+      "rating": 4.5,
+      "createdAt": "2026-12-04"
+    },
+    {
+      "id": 64,
+      "name": "Apple Studio Display",
+      "category": "Monitors",
+      "price": 159999,
+      "stock": 6,
+      "status": "LOWSTOCK",
+      "rating": 4.8,
+      "createdAt": "2026-12-05"
+    },
+    {
+      "id": 65,
+      "name": "Samsung Smart TV",
+      "category": "Televisions",
+      "price": 54999,
+      "stock": 18,
+      "status": "INSTOCK",
+      "rating": 4.5,
+      "createdAt": "2026-12-06"
+    },
+    {
+      "id": 66,
+      "name": "Samsung 24 Inch Monitor",
+      "category": "Monitors",
+      "price": 10999,
+      "stock": 30,
+      "status": "INSTOCK",
+      "rating": 4.3,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "id": 67,
+      "name": "Samsung 27 Inch Monitor",
+      "category": "Monitors",
+      "price": 17999,
+      "stock": 25,
+      "status": "INSTOCK",
+      "rating": 4.5,
+      "createdAt": "2026-12-08"
+    },
+    {
+      "id": 68,
+      "name": "Samsung OLED TV",
+      "category": "Televisions",
+      "price": 149999,
+      "stock": 7,
+      "status": "LOWSTOCK",
+      "rating": 4.9,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": 69,
+      "name": "Samsung Curved TV",
+      "category": "Televisions",
+      "price": 79999,
+      "stock": 10,
+      "status": "INSTOCK",
+      "rating": 4.6,
+      "createdAt": "2026-12-10"
+    },
+    {
+      "id": 70,
+      "name": "Samsung 8K TV",
+      "category": "Televisions",
+      "price": 199999,
+      "stock": 5,
+      "status": "LOWSTOCK",
+      "rating": 4.9,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": 71,
+      "name": "Samsung Refrigerator",
+      "category": "Home Appliances",
+      "price": 64999,
+      "stock": 12,
+      "status": "INSTOCK",
+      "rating": 4.6,
+      "createdAt": "2026-12-12"
+    },
+    {
+      "id": 72,
+      "name": "Samsung Washing Machine",
+      "category": "Home Appliances",
+      "price": 42999,
+      "stock": 15,
+      "status": "INSTOCK",
+      "rating": 4.5,
+      "createdAt": "2026-12-13"
+    },
+    {
+      "id": 73,
+      "name": "Samsung Galaxy Watch",
+      "category": "Wearables",
+      "price": 24999,
+      "stock": 20,
+      "status": "INSTOCK",
+      "rating": 4.5,
+      "createdAt": "2026-12-14"
+    },
+    {
+      "id": 74,
+      "name": "Samsung Galaxy Ring",
+      "category": "Wearables",
+      "price": 34999,
+      "stock": 8,
+      "status": "LOWSTOCK",
+      "rating": 4.4,
+      "createdAt": "2026-12-15"
+    },
+    {
+      "id": 75,
+      "name": "Samsung Portable SSD",
+      "category": "Storage",
+      "price": 12999,
+      "stock": 35,
+      "status": "INSTOCK",
+      "rating": 4.7,
+      "createdAt": "2026-12-16"
+    },
+    {
+      "id": 76,
+      "name": "Samsung 1TB Internal SSD",
+      "category": "Storage",
+      "price": 8999,
+      "stock": 40,
+      "status": "INSTOCK",
+      "rating": 4.6,
+      "createdAt": "2026-12-17"
+    },
+    {
+      "id": 77,
+      "name": "Samsung Gaming Monitor",
+      "category": "Monitors",
+      "price": 34999,
+      "stock": 14,
+      "status": "INSTOCK",
+      "rating": 4.7,
+      "createdAt": "2026-12-18"
+    },
+    {
+      "id": 78,
+      "name": "Samsung Soundbar",
+      "category": "Audio",
+      "price": 24999,
+      "stock": 16,
+      "status": "INSTOCK",
+      "rating": 4.5,
+      "createdAt": "2026-12-19"
+    },
+    {
+      "id": 79,
+      "name": "Samsung Microwave Oven",
+      "category": "Home Appliances",
+      "price": 12999,
+      "stock": 22,
+      "status": "INSTOCK",
+      "rating": 4.3,
+      "createdAt": "2026-12-20"
+    },
+    {
+      "id": 80,
+      "name": "Samsung Dishwasher",
+      "category": "Home Appliances",
+      "price": 49999,
+      "stock": 9,
+      "status": "LOWSTOCK",
+      "rating": 4.4,
+      "createdAt": "2026-12-21"
+    },
+    {
+      "id": 81,
+      "name": "Apple iPhone 16",
+      "category": "Smartphones",
+      "price": 69999,
+      "stock": 20,
+      "status": "INSTOCK",
+      "rating": 4.7,
+      "createdAt": "2026-12-22"
+    },
+    {
+      "id": 82,
+      "name": "Apple iPhone 17",
+      "category": "Smartphones",
+      "price": 79999,
+      "stock": 15,
+      "status": "INSTOCK",
+      "rating": 4.8,
+      "createdAt": "2026-12-23"
+    },
+    {
+      "id": 83,
+      "name": "Apple iPad Air",
+      "category": "Tablets",
+      "price": 59999,
+      "stock": 18,
+      "status": "INSTOCK",
+      "rating": 4.7,
+      "createdAt": "2026-12-24"
+    },
+    {
+      "id": 84,
+      "name": "Apple iPad Pro",
+      "category": "Tablets",
+      "price": 99999,
+      "stock": 10,
+      "status": "INSTOCK",
+      "rating": 4.9,
+      "createdAt": "2026-12-25"
+    },
+    {
+      "id": 85,
+      "name": "Apple AirPods Pro",
+      "category": "Audio",
+      "price": 24999,
+      "stock": 22,
+      "status": "INSTOCK",
+      "rating": 4.8,
+      "createdAt": "2026-12-26"
+    },
+    {
+      "id": 86,
+      "name": "Apple AirPods Max",
+      "category": "Audio",
+      "price": 59999,
+      "stock": 7,
+      "status": "LOWSTOCK",
+      "rating": 4.7,
+      "createdAt": "2026-12-27"
+    },
+    {
+      "id": 87,
+      "name": "Sony PlayStation 5",
+      "category": "Gaming",
+      "price": 54999,
+      "stock": 12,
+      "status": "INSTOCK",
+      "rating": 4.9,
+      "createdAt": "2026-12-02"
+    },
+    {
+      "id": 88,
+      "name": "Xbox Series X",
+      "category": "Gaming",
+      "price": 52999,
+      "stock": 9,
+      "status": "LOWSTOCK",
+      "rating": 4.7,
+      "createdAt": "2026-12-03"
+    },
+    {
+      "id": 89,
+      "name": "Sony WH-1000XM5 Headphones",
+      "category": "Audio",
+      "price": 29999,
+      "stock": 17,
+      "status": "INSTOCK",
+      "rating": 4.8,
+      "createdAt": "2026-12-04"
+    },
+    {
+      "id": 90,
+      "name": "Logitech MX Master Mouse",
+      "category": "Accessories",
+      "price": 9999,
+      "stock": 26,
+      "status": "INSTOCK",
+      "rating": 4.6,
+      "createdAt": "2026-12-05"
+    },
+    {
+      "id": 91,
+      "name": "Dell XPS Laptop",
+      "category": "Laptops",
+      "price": 139999,
+      "stock": 8,
+      "status": "LOWSTOCK",
+      "rating": 4.6,
+      "createdAt": "2026-12-06"
+    },
+    {
+      "id": 92,
+      "name": "LG UltraWide Monitor",
+      "category": "Monitors",
+      "price": 45999,
+      "stock": 11,
+      "status": "INSTOCK",
+      "rating": 4.7,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "id": 93,
+      "name": "Canon EOS R50 Camera",
+      "category": "Cameras",
+      "price": 69999,
+      "stock": 10,
+      "status": "INSTOCK",
+      "rating": 4.6,
+      "createdAt": "2026-12-08"
+    },
+    {
+      "id": 94,
+      "name": "GoPro HERO Camera",
+      "category": "Cameras",
+      "price": 39999,
+      "stock": 13,
+      "status": "INSTOCK",
+      "rating": 4.5,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": 95,
+      "name": "JBL Flip Bluetooth Speaker",
+      "category": "Audio",
+      "price": 9999,
+      "stock": 28,
+      "status": "INSTOCK",
+      "rating": 4.6,
+      "createdAt": "2026-12-10"
+    },
+    {
+      "id": 96,
+      "name": "Amazon Echo Smart Speaker",
+      "category": "Smart Home",
+      "price": 4999,
+      "stock": 32,
+      "status": "INSTOCK",
+      "rating": 4.3,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": 97,
+      "name": "Google Nest Hub",
+      "category": "Smart Home",
+      "price": 8999,
+      "stock": 15,
+      "status": "INSTOCK",
+      "rating": 4.4,
+      "createdAt": "2026-12-12"
+    },
+    {
+      "id": 98,
+      "name": "TP-Link WiFi Router",
+      "category": "Networking",
+      "price": 5999,
+      "stock": 25,
+      "status": "INSTOCK",
+      "rating": 4.2,
+      "createdAt": "2026-12-13"
+    },
+    {
+      "id": 99,
+      "name": "Logitech Wireless Keyboard",
+      "category": "Accessories",
+      "price": 3999,
+      "stock": 40,
+      "status": "INSTOCK",
+      "rating": 4.4,
+      "createdAt": "2026-12-14"
+    },
+    {
+      "id": 100,
+      "name": "Apple USB-C Charger",
+      "category": "Accessories",
+      "price": 1999,
+      "stock": 50,
+      "status": "INSTOCK",
+      "rating": 4.5,
+      "createdAt": "2026-12-15"
+    },
+    {
+      "name": "HDD",
+      "category": "Smartphones",
+      "price": 19999,
+      "stock": 5,
+      "rating": 4.5,
+      "status": "LOWSTOCK",
+      "createdAt": "2026-12-29",
+      "id": 101
+    },
+    {
+      "name": "SSD",
+      "category": "Electonics",
+      "price": 26600,
+      "stock": 19,
+      "rating": 5,
+      "status": "INSTOCK",
+      "createdAt": "2026-12-29",
+      "id": 102
+    },
+    {
+      "name": "Adapter Samsung",
+      "category": "Electronics",
+      "price": 599,
+      "stock": 90,
+      "rating": 4.8,
+      "status": "INSTOCK",
+      "createdAt": "2026-12-29",
+      "id": 103
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "customer": "Taylor Swift",
+      "productId": 1,
+      "quantity": 2,
+      "total": 259.98,
+      "status": "DELIVERED",
+      "date": "2026-07-10"
+    },
+    {
+      "id": 3,
+      "customer": "Sydney Sweeney",
+      "productId": 7,
+      "quantity": 1,
+      "total": 79.99,
+      "status": "DELIVERED",
+      "date": "2026-08-25"
+    },
+    {
+      "id": 4,
+      "customer": "Ana de Armas",
+      "productId": 2,
+      "quantity": 1,
+      "total": 249,
+      "status": "SHIPPED",
+      "date": "2026-09-12"
+    },
+    {
+      "id": 5,
+      "customer": "Elizabeth Olsen",
+      "productId": 9,
+      "quantity": 3,
+      "total": 179.97,
+      "status": "DELIVERED",
+      "date": "2026-10-08"
+    },
+    {
+      "id": 6,
+      "customer": "Lana Del Rey",
+      "productId": 5,
+      "quantity": 2,
+      "total": 79.98,
+      "status": "CANCELLED",
+      "date": "2026-10-30"
+    },
+    {
+      "id": 7,
+      "customer": "Natalie Portman",
+      "productId": 10,
+      "quantity": 5,
+      "total": 75,
+      "status": "DELIVERED",
+      "date": "2026-11-11"
+    },
+    {
+      "id": 8,
+      "customer": "Zendaya",
+      "productId": 11,
+      "quantity": 1,
+      "total": 69,
+      "status": "SHIPPED",
+      "date": "2026-11-28"
+    },
+    {
+      "id": 9,
+      "customer": "Ariana Grande",
+      "productId": 1,
+      "quantity": 1,
+      "total": 129.99,
+      "status": "PENDING",
+      "date": "2026-12-10"
+    },
+    {
+      "id": 10,
+      "customer": "Margot Robbie",
+      "productId": 12,
+      "quantity": 4,
+      "total": 79.96,
+      "status": "PENDING",
+      "date": "2026-12-18"
+    },
+    {
+      "id": 11,
+      "customer": "Selena Gomez",
+      "productId": 15,
+      "quantity": 1,
+      "total": 44999,
+      "status": "DELIVERED",
+      "date": "2026-12-19"
+    },
+    {
+      "id": 12,
+      "customer": "Rihanna",
+      "productId": 17,
+      "quantity": 1,
+      "total": 79999,
+      "status": "SHIPPED",
+      "date": "2026-12-19"
+    },
+    {
+      "id": 13,
+      "customer": "Billie Eilish",
+      "productId": 43,
+      "quantity": 2,
+      "total": 17998,
+      "status": "DELIVERED",
+      "date": "2026-12-20"
+    },
+    {
+      "id": 14,
+      "customer": "Dua Lipa",
+      "productId": 49,
+      "quantity": 1,
+      "total": 109999,
+      "status": "PENDING",
+      "date": "2026-12-20"
+    },
+    {
+      "id": 15,
+      "customer": "Lady Gaga",
+      "productId": 68,
+      "quantity": 1,
+      "total": 149999,
+      "status": "SHIPPED",
+      "date": "2026-12-20"
+    },
+    {
+      "id": 16,
+      "customer": "Anne Hathaway",
+      "productId": 81,
+      "quantity": 1,
+      "total": 69999,
+      "status": "DELIVERED",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 17,
+      "customer": "Emma Watson",
+      "productId": 46,
+      "quantity": 1,
+      "total": 69999,
+      "status": "DELIVERED",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 18,
+      "customer": "Scarlett Johansson",
+      "productId": 87,
+      "quantity": 1,
+      "total": 54999,
+      "status": "SHIPPED",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 19,
+      "customer": "Katy Perry",
+      "productId": 95,
+      "quantity": 2,
+      "total": 19998,
+      "status": "DELIVERED",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 20,
+      "customer": "Olivia Rodrigo",
+      "productId": 82,
+      "quantity": 1,
+      "total": 79999,
+      "status": "PENDING",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 21,
+      "customer": "Deepika Padukone",
+      "productId": 16,
+      "quantity": 1,
+      "total": 59999,
+      "status": "DELIVERED",
+      "date": "2026-12-23"
+    },
+    {
+      "id": 22,
+      "customer": "Priyanka Chopra",
+      "productId": 53,
+      "quantity": 1,
+      "total": 199999,
+      "status": "SHIPPED",
+      "date": "2026-12-23"
+    },
+    {
+      "id": 23,
+      "customer": "Alia Bhatt",
+      "productId": 38,
+      "quantity": 2,
+      "total": 31998,
+      "status": "DELIVERED",
+      "date": "2026-12-23"
+    },
+    {
+      "id": 24,
+      "customer": "Shraddha Kapoor",
+      "productId": 73,
+      "quantity": 1,
+      "total": 24999,
+      "status": "PENDING",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 25,
+      "customer": "Kriti Sanon",
+      "productId": 71,
+      "quantity": 1,
+      "total": 64999,
+      "status": "DELIVERED",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 26,
+      "customer": "Jisoo",
+      "productId": 39,
+      "quantity": 1,
+      "total": 49999,
+      "status": "SHIPPED",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 27,
+      "customer": "Jennie",
+      "productId": 44,
+      "quantity": 1,
+      "total": 6999,
+      "status": "DELIVERED",
+      "date": "2026-12-25"
+    },
+    {
+      "id": 28,
+      "customer": "Rosé",
+      "productId": 85,
+      "quantity": 2,
+      "total": 49998,
+      "status": "PENDING",
+      "date": "2026-12-25"
+    },
+    {
+      "id": 29,
+      "customer": "Lisa",
+      "productId": 89,
+      "quantity": 1,
+      "total": 29999,
+      "status": "DELIVERED",
+      "date": "2026-12-25"
+    },
+    {
+      "id": 30,
+      "customer": "Miley Cyrus",
+      "productId": 61,
+      "quantity": 1,
+      "total": 59999,
+      "status": "CANCELLED",
+      "date": "2026-12-26"
+    },
+    {
+      "id": 31,
+      "customer": "Shakira",
+      "productId": 65,
+      "quantity": 1,
+      "total": 54999,
+      "status": "DELIVERED",
+      "date": "2026-12-26"
+    },
+    {
+      "id": 32,
+      "customer": "Beyoncé",
+      "productId": 70,
+      "quantity": 1,
+      "total": 199999,
+      "status": "SHIPPED",
+      "date": "2026-12-26"
+    },
+    {
+      "id": 33,
+      "customer": "Adele",
+      "productId": 78,
+      "quantity": 1,
+      "total": 24999,
+      "status": "PENDING",
+      "date": "2026-12-27"
+    },
+    {
+      "id": 34,
+      "customer": "Florence Pugh",
+      "productId": 91,
+      "quantity": 1,
+      "total": 139999,
+      "status": "DELIVERED",
+      "date": "2026-12-27"
+    },
+    {
+      "id": 35,
+      "customer": "Anya Taylor-Joy",
+      "productId": 93,
+      "quantity": 1,
+      "total": 69999,
+      "status": "SHIPPED",
+      "date": "2026-12-27"
+    },
+    {
+      "id": 36,
+      "customer": "Dua Lipa",
+      "productId": 67,
+      "quantity": 2,
+      "total": 35998,
+      "status": "DELIVERED",
+      "date": "2026-12-27"
+    },
+    {
+      "id": 37,
+      "customer": "Hwasa",
+      "productId": 75,
+      "quantity": 1,
+      "total": 12999,
+      "status": "PENDING",
+      "date": "2026-12-27"
+    },
+    {
+      "id": 38,
+      "customer": "Taylor Swift",
+      "productId": 83,
+      "quantity": 1,
+      "total": 59999,
+      "status": "DELIVERED",
+      "date": "2026-12-28"
+    },
+    {
+      "id": 39,
+      "customer": "Sydney Sweeney",
+      "productId": 62,
+      "quantity": 2,
+      "total": 15998,
+      "status": "SHIPPED",
+      "date": "2026-12-28"
+    },
+    {
+      "id": 40,
+      "customer": "Natalie Portman",
+      "productId": 97,
+      "quantity": 1,
+      "total": 8999,
+      "status": "PENDING",
+      "date": "2026-12-28"
+    }
+  ]
+}

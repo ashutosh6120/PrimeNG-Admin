@@ -1,0 +1,12 @@
+<div class="h-screen flex flex-col">
+  <app-topbar></app-topbar>
+
+  <div class="flex flex-1 overflow-hidden">
+    <app-sidebar />
+
+    <!-- Why use overflow-hidden on the outer box and overflow-auto on main? So that when a page is long, only the content area scrolls. The topbar and sidebar stay fixed in place, like in real admin apps. -->
+    <main class="flex-1 overflow-auto p-6 bg-surface-50 dark:bg-surface-950">
+      <router-outlet />
+    </main>
+  </div>
+</div>
